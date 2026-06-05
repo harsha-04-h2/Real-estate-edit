@@ -1,0 +1,228 @@
+{
+    "reference_metadata": {
+        "file": "refrence.mp4",
+        "fps": 30.0,
+        "duration": 24.066666666666666,
+        "width": 1276,
+        "height": 718,
+        "total_shots": 24
+    },
+    "shots": [
+        {
+            "shot_index": 1,
+            "start_time": 0.0,
+            "end_time": 0.533,
+            "duration": 0.533,
+            "motion_direction": "pan_left",
+            "speed_ramp": "fast_to_slow",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 2,
+            "start_time": 0.533,
+            "end_time": 1.233,
+            "duration": 0.7,
+            "motion_direction": "zoom_out",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 3,
+            "start_time": 1.233,
+            "end_time": 1.933,
+            "duration": 0.7,
+            "motion_direction": "zoom_out",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 4,
+            "start_time": 1.933,
+            "end_time": 2.667,
+            "duration": 0.733,
+            "motion_direction": "tilt_up",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 5,
+            "start_time": 2.667,
+            "end_time": 3.3,
+            "duration": 0.633,
+            "motion_direction": "tilt_up",
+            "speed_ramp": "fast_to_slow",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 6,
+            "start_time": 3.3,
+            "end_time": 4.067,
+            "duration": 0.767,
+            "motion_direction": "static",
+            "speed_ramp": "fast_to_slow",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 7,
+            "start_time": 4.067,
+            "end_time": 4.767,
+            "duration": 0.7,
+            "motion_direction": "tilt_down",
+            "speed_ramp": "slow_to_fast",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 8,
+            "start_time": 4.767,
+            "end_time": 6.9,
+            "duration": 2.133,
+            "motion_direction": "tilt_down",
+            "speed_ramp": "none",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 9,
+            "start_time": 6.9,
+            "end_time": 7.667,
+            "duration": 0.767,
+            "motion_direction": "tilt_down",
+            "speed_ramp": "fast_to_slow",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 10,
+            "start_time": 7.667,
+            "end_time": 8.367,
+            "duration": 0.7,
+            "motion_direction": "tilt_up",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 11,
+            "start_time": 8.367,
+            "end_time": 9.067,
+            "duration": 0.7,
+            "motion_direction": "static",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 12,
+            "start_time": 9.067,
+            "end_time": 10.5,
+            "duration": 1.433,
+            "motion_direction": "static",
+            "speed_ramp": "slow_fast_slow",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 13,
+            "start_time": 10.5,
+            "end_time": 11.233,
+            "duration": 0.733,
+            "motion_direction": "pan_left",
+            "speed_ramp": "slow_to_fast",
+            "transition": "push_left"
+        },
+        {
+            "shot_index": 14,
+            "start_time": 11.233,
+            "end_time": 11.933,
+            "duration": 0.7,
+            "motion_direction": "pan_left",
+            "speed_ramp": "fast_to_slow",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 15,
+            "start_time": 11.933,
+            "end_time": 12.633,
+            "duration": 0.7,
+            "motion_direction": "tilt_down",
+            "speed_ramp": "none",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 16,
+            "start_time": 12.633,
+            "end_time": 13.367,
+            "duration": 0.733,
+            "motion_direction": "pan_left",
+            "speed_ramp": "slow_to_fast",
+            "transition": "push_left"
+        },
+        {
+            "shot_index": 17,
+            "start_time": 13.367,
+            "end_time": 14.1,
+            "duration": 0.733,
+            "motion_direction": "zoom_out",
+            "speed_ramp": "none",
+            "transition": "motion_blur_transition"
+        },
+        {
+            "shot_index": 18,
+            "start_time": 14.1,
+            "end_time": 16.2,
+            "duration": 2.1,
+            "motion_direction": "zoom_in",
+            "speed_ramp": "slow_to_fast",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 19,
+            "start_time": 16.2,
+            "end_time": 17.633,
+            "duration": 1.433,
+            "motion_direction": "static",
+            "speed_ramp": "none",
+            "transition": "push_down"
+        },
+        {
+            "shot_index": 20,
+            "start_time": 17.633,
+            "end_time": 19.067,
+            "duration": 1.433,
+            "motion_direction": "pan_right",
+            "speed_ramp": "none",
+            "transition": "zoom_transition"
+        },
+        {
+            "shot_index": 21,
+            "start_time": 19.067,
+            "end_time": 20.467,
+            "duration": 1.4,
+            "motion_direction": "tilt_up",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 22,
+            "start_time": 20.467,
+            "end_time": 21.9,
+            "duration": 1.433,
+            "motion_direction": "static",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 23,
+            "start_time": 21.9,
+            "end_time": 22.633,
+            "duration": 0.733,
+            "motion_direction": "static",
+            "speed_ramp": "none",
+            "transition": "cut"
+        },
+        {
+            "shot_index": 24,
+            "start_time": 22.633,
+            "end_time": 24.067,
+            "duration": 1.433,
+            "motion_direction": "pan_left",
+            "speed_ramp": "slow_to_fast",
+            "transition": "cut"
+        }
+    ]
+}

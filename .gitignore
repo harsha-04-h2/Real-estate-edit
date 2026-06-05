@@ -1,0 +1,12 @@
+# Compiled python files
+__pycache__/
+*.pyc
+
+# Local config / workspace
+.vscode/
+.idea/
+.gemini/
+
+# Large media files (optional - uncomment if you want to exclude them from git)
+# *.mp4
+# output/*.mp4

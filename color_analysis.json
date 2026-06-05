@@ -1,0 +1,58 @@
+{
+    "analysis": {
+        "luminance": {
+            "mean_brightness": 43.25,
+            "contrast_std": 27.75,
+            "shadow_percentage": 40.57,
+            "highlight_percentage": 15.34
+        },
+        "contrast_curve": [
+            0.0214,
+            0.1972,
+            0.2795,
+            0.3677,
+            0.4565,
+            0.568,
+            0.6836,
+            0.8086,
+            0.9051,
+            0.9764
+        ],
+        "saturation_profile": {
+            "v_bins_0_to_1": [
+                0.48,
+                0.361,
+                0.301,
+                0.289,
+                0.214,
+                0.179,
+                0.167,
+                0.137,
+                0.191,
+                0.166
+            ],
+            "overall_mean_saturation": 0.26
+        },
+        "color_tints": {
+            "shadows": {
+                "a_channel_tint": 1.389,
+                "b_channel_tint": -1.423,
+                "tint_description": "magenta-blue"
+            },
+            "midtones": {
+                "a_channel_tint": -0.253,
+                "b_channel_tint": 2.414,
+                "tint_description": "yellow"
+            },
+            "highlights": {
+                "a_channel_tint": -3.344,
+                "b_channel_tint": -5.27,
+                "tint_description": "cool teal"
+            }
+        },
+        "color_temperature": {
+            "balance": "Cool",
+            "yellow_yellow_blue_ratio": -5.27
+        }
+    }
+}
